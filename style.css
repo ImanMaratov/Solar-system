@@ -1,0 +1,129 @@
+body {
+	background-image: url(./photo_2025-08-28_15-11-19.jpg);
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+
+.ss {
+	position: relative;
+	width: 100;
+	height: 100vh;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.sun {
+	position: absolute;
+	width: 60px;
+	height: 60px;
+	background: radial-gradient(circle, #ffcc00, #ff9900);
+	border-radius: 50%;
+}
+
+.orbit {
+	position: absolute;
+	border-radius: 50%;
+	animation: rotate linear infinite;
+}
+
+.planet {
+	position: absolute;
+	top: 50%;
+	left: 100%;
+	transform: translate(-50%, -50%);
+	border-radius: 50%;
+}
+
+/* планеты */
+.mercury {
+	width: 10px;
+	height: 10px;
+	background: gray;
+}
+.venera {
+	width: 14px;
+	height: 14px;
+	background: #d4af37;
+}
+.earth {
+	width: 16px;
+	height: 16px;
+	background: #0b7923;
+}
+.mars {
+	width: 14px;
+	height: 14px;
+	background: #b22222;
+}
+.jupiter {
+	width: 30px;
+	height: 30px;
+	background: #d2b48c;
+}
+.saturn {
+	width: 28px;
+	height: 28px;
+	background: #deb887;
+}
+.uranus {
+	width: 20px;
+	height: 20px;
+	background: #add8e6;
+}
+.neptune {
+	width: 20px;
+	height: 20px;
+	background: #4169e1;
+}
+
+/* размер менен скорость */
+.orbit1 {
+	width: 150px;
+	height: 150px;
+	animation-duration: 10s;
+}
+.orbit2 {
+	width: 200px;
+	height: 200px;
+	animation-duration: 15s;
+}
+.orbit3 {
+	width: 250px;
+	height: 250px;
+	animation-duration: 20s;
+}
+.orbit4 {
+	width: 300px;
+	height: 300px;
+	animation-duration: 25s;
+}
+.orbit5 {
+	width: 370px;
+	height: 370px;
+	animation-duration: 30s;
+}
+.orbit6 {
+	width: 440px;
+	height: 440px;
+	animation-duration: 35s;
+}
+.orbit7 {
+	width: 500px;
+	height: 500px;
+	animation-duration: 40s;
+}
+.orbit8 {
+	width: 570px;
+	height: 570px;
+	animation-duration: 45s;
+}
+
+@keyframes rotate {
+	from {
+		transform: rotate(0deg);
+	}
+	to {
+		transform: rotate(360deg);
+	}
+}
